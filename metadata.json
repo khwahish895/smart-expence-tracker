@@ -1,0 +1,5 @@
+{
+  "name": "Smart Expense Tracker",
+  "description": "A comprehensive personal finance management tool for tracking daily expenses with interactive visualizations, CRUD operations, and insightful summaries.",
+  "requestFramePermissions": []
+}
